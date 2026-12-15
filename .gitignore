@@ -1,0 +1,32 @@
+# Environments & secrets
+.env
+*.env.local
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Downloaded raw datasets (large / external)
+ml/datasets/raw/*.csv
+ml/datasets/raw/*.txt
+ml/datasets/raw/*.json
+!ml/datasets/raw/.gitkeep
+
+# Local SQLite databases generated at runtime (keep seeded schema/scripts)
+*.sqlite
+*.db-journal
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+
+# OS & Editor
+.DS_Store
+Thumbs.db

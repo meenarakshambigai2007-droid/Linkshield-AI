@@ -1,0 +1,1 @@
+-keep class com.linkshield.ai.data.remote.** { *; }

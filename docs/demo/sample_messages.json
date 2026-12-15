@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Fake Bank Block (Expected: scam)",
+    "url": "https://example-bank-verify.com/sbi-kyc",
+    "message_text": "Your bank account will be blocked today! Verify your KYC immediately and share OTP.",
+    "expected_verdict": "scam"
+  },
+  {
+    "label": "Fake Courier Fee (Expected: scam or suspicious)",
+    "url": "https://bit.ly/india-post-parcel-fee",
+    "message_text": "Your India Post parcel is held at customs. Pay Rs 45 delivery charge today.",
+    "expected_verdict": "scam"
+  },
+  {
+    "label": "Fake Prize / Hinglish (Expected: scam or suspicious)",
+    "url": "https://prize-winner-claim.xyz/inam",
+    "message_text": "Badhai ho! Aapne 25 lakh ka inam jeeta hai. Claim karne ke liye 500 rupaye bhejein.",
+    "expected_verdict": "scam"
+  },
+  {
+    "label": "Suspicious Shortened Link Only (Expected: suspicious)",
+    "url": "https://tinyurl.com/check-order-status",
+    "message_text": "Please check your order details here.",
+    "expected_verdict": "suspicious"
+  },
+  {
+    "label": "Safe Official Message (Expected: no_known_threat)",
+    "url": "https://www.hdfcbank.com",
+    "message_text": "Here is the official HDFC Bank website we discussed earlier.",
+    "expected_verdict": "no_known_threat"
+  },
+  {
+    "label": "Unreachable Unknown Link (Expected: could_not_check)",
+    "url": "https://unreachable-site-demo-check.invalid/page",
+    "message_text": "Take a look at this link.",
+    "expected_verdict": "could_not_check"
+  }
+]

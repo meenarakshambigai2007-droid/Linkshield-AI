@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LinkShield AI</string>
+    <string name="share_scan_label">Scan with LinkShield</string>
+    <string name="notification_listener_label">LinkShield Scam Link Scanner</string>
+</resources>

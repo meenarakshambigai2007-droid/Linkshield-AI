@@ -1,0 +1,27 @@
+{
+  "brands": [
+    {"name": "State Bank of India (SBI)", "domains": ["onlinesbi.sbi", "sbi.co.in", "yonosbi.com"], "keywords": ["sbi", "onlinesbi", "yono"]},
+    {"name": "HDFC Bank", "domains": ["hdfcbank.com", "hdfc.com"], "keywords": ["hdfc", "hdfcbank"]},
+    {"name": "ICICI Bank", "domains": ["icicibank.com"], "keywords": ["icici", "icicibank"]},
+    {"name": "Axis Bank", "domains": ["axisbank.com"], "keywords": ["axis", "axisbank"]},
+    {"name": "Kotak Mahindra Bank", "domains": ["kotak.com"], "keywords": ["kotak"]},
+    {"name": "Punjab National Bank (PNB)", "domains": ["pnbindia.in", "netpnb.com"], "keywords": ["pnb"]},
+    {"name": "Bank of Baroda", "domains": ["bankofbaroda.in"], "keywords": ["bob", "baroda"]},
+    {"name": "Paytm", "domains": ["paytm.com"], "keywords": ["paytm"]},
+    {"name": "PhonePe", "domains": ["phonepe.com"], "keywords": ["phonepe"]},
+    {"name": "Google Pay", "domains": ["pay.google.com"], "keywords": ["gpay", "googlepay"]},
+    {"name": "BHIM / NPCI", "domains": ["bhimupi.org.in", "npci.org.in"], "keywords": ["bhim", "upi", "npci"]},
+    {"name": "India Post", "domains": ["indiapost.gov.in"], "keywords": ["indiapost", "postoffice"]},
+    {"name": "UIDAI / Aadhaar", "domains": ["uidai.gov.in"], "keywords": ["aadhaar", "uidai"]},
+    {"name": "Income Tax India", "domains": ["incometax.gov.in", "incometaxindia.gov.in"], "keywords": ["incometax", "pan", "efiling"]},
+    {"name": "EPFO", "domains": ["epfindia.gov.in"], "keywords": ["epfo", "pf"]},
+    {"name": "Amazon", "domains": ["amazon.in", "amazon.com"], "keywords": ["amazon"]},
+    {"name": "Flipkart", "domains": ["flipkart.com"], "keywords": ["flipkart"]},
+    {"name": "Delhivery", "domains": ["delhivery.com"], "keywords": ["delhivery"]},
+    {"name": "Blue Dart", "domains": ["bluedart.com"], "keywords": ["bluedart"]},
+    {"name": "FedEx", "domains": ["fedex.com"], "keywords": ["fedex"]},
+    {"name": "DHL", "domains": ["dhl.com"], "keywords": ["dhl"]},
+    {"name": "WhatsApp", "domains": ["whatsapp.com", "wa.me"], "keywords": ["whatsapp"]},
+    {"name": "PayPal", "domains": ["paypal.com"], "keywords": ["paypal"]}
+  ]
+}

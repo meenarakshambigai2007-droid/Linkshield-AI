@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LinkShield AI</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 320px;
+      padding: 14px;
+      margin: 0;
+      color: #111827;
+    }
+    h1 { font-size: 18px; margin: 0 0 10px; color: #0d47a1; }
+    label { display: block; font-size: 13px; font-weight: bold; margin: 8px 0 4px; }
+    input, select, textarea, button {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: 1px solid #9ca3af;
+    }
+    button {
+      margin-top: 10px;
+      background: #0d47a1;
+      color: #ffffff;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 8px;
+      background: #f3f4f6;
+      font-size: 14px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>LinkShield AI</h1>
+
+  <label for="backendUrl">Backend URL</label>
+  <input id="backendUrl" type="text" placeholder="http://127.0.0.1:8000" />
+
+  <label for="language">Warning Language</label>
+  <select id="language">
+    <option value="en">English</option>
+    <option value="hi">Hindi (हिन्दी)</option>
+  </select>
+
+  <button id="saveSettings" type="button">Save Settings</button>
+
+  <label for="manualUrl">Check a Link Safely</label>
+  <input id="manualUrl" type="text" placeholder="https://example-bank-verify.com" />
+  <button id="scanNow" type="button">Scan Link</button>
+
+  <div id="resultBox" class="result"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

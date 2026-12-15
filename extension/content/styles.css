@@ -1,0 +1,60 @@
+.ls-inline-wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.ls-scan-btn {
+  background-color: #0d47a1;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ls-scan-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.ls-verdict-badge {
+  border-radius: 6px;
+  padding: 4px 9px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.ls-badge-scam {
+  background-color: #b71c1c;
+}
+
+.ls-badge-suspicious {
+  background-color: #e65100;
+}
+
+.ls-badge-safe {
+  background-color: #1b5e20;
+}
+
+.ls-badge-unknown {
+  background-color: #424242;
+}
+
+.ls-detail-box {
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  font-size: 14px;
+  line-height: 1.4;
+}
